@@ -93,7 +93,34 @@ Total scan time can be further reduced by combining a 2-minute multi-echo UTE ac
   <img src="/assets/proj/canon_2_ute/pic5.png" alt="Comprehensive MRI-only MSK Exam" style="max-width: 100%; height: auto;">
 </figure>
 
-Together, this approach enables a comprehensive, MRI-only MSK examination in under 5 minutes. As a result, a single MRI-only exam can provide information traditionally obtained from both MRI and CT, while achieving CT-like throughput. This capability has the potential to position MRI as a first-line imaging modality, particularly by reducing or eliminating the need for subsequent MRI and/or CT examinations.
+<figure>
+  <img src="/assets/proj/canon_2_ute/DLR_FastKnee.png" alt="Fast Knee MRI" style="max-width: 100%; height: auto;">
+  <figcaption style="font-size: 0.85em; font-style: italic; text-align: center;">DLR-enabled fast knee MRI. Source: <strong>Hung P. Do</strong> et al., "Deep Learning Denoising Reconstruction Enables up to 2X Scan Time Reduction while Maintaining Image Quality for Musculoskeletal MRI", ISMRM 2023.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/proj/canon_2_ute/DLR_FastAnkle.png" alt="Fast Ankle MRI" style="max-width: 100%; height: auto;">
+  <figcaption style="font-size: 0.85em; font-style: italic; text-align: center;">DLR-enabled fast ankle MRI. Source: <strong>Hung P. Do</strong> et al., "Deep Learning Denoising Reconstruction Enables up to 2X Scan Time Reduction while Maintaining Image Quality for Musculoskeletal MRI", ISMRM 2023.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/proj/canon_2_ute/DLR_FastShoulder.png" alt="Fast Shoulder MRI" style="max-width: 100%; height: auto;">
+  <figcaption style="font-size: 0.85em; font-style: italic; text-align: center;">DLR-enabled fast shoulder MRI. Source: <strong>Hung P. Do</strong> et al., "Deep Learning Denoising Reconstruction Enables up to 2X Scan Time Reduction while Maintaining Image Quality for Musculoskeletal MRI", ISMRM 2023.</figcaption>
+</figure>
+
+Together, this approach enables a comprehensive, MRI-only MSK examination in under 10 minutes. As a result, a single MRI-only exam can provide information traditionally obtained from both MRI and CT, while achieving CT-like throughput. This capability has the potential to position MRI as a first-line imaging modality, particularly by reducing or eliminating the need for subsequent MRI and/or CT examinations.
+
+<div class="slides">
+  <iframe class="slides-pdf"
+    src="/assets/pdf/slides/rsna2026_mecho_ute_talk_rev5.1_HTML.pdf"
+    allowfullscreen loading="lazy" title="ISMRM 2025 slides"
+    height="750px"></iframe>
+  <div class="slides-swipe">
+    <img src="/assets/proj/canon_2_ute/rsna2026_mecho_ute_talk_title_slide.png" alt="Slide 1" loading="lazy">
+    <!-- add one <img> per slide -->
+  </div>
+  <p><a href="/assets/pdf/slides/rsna2026_mecho_ute_talk_rev5.1_HTML.pdf">Download PDF</a></p>
+</div>
 
 # Preprint (under peer review)
 <ul>
