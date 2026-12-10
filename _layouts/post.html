@@ -53,9 +53,11 @@ layout: default
       {{ content }}
     </div>
 
-    <div class="bubbles-vote"></div>
-    <script src="https://bubbles.town/vote.js" defer></script>
-
+    <center>
+  <div class="bubbles-vote" data-url="{{ page.url | absolute_url }}"></div>
+  <script src="https://bubbles.town/vote.js" defer></script>
+    </center>
+    
     {% if page.citation %}
     <hr>
       {% include citation.html %}
