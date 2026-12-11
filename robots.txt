@@ -1,11 +1,7 @@
----
-permalink: /robots.txt
----
-
 User-agent: BubblesBot
 Allow: /
 
 User-agent: *
 Disallow:
 
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+Sitemap: https://hdocmsu.github.io/sitemap.xml
