@@ -119,7 +119,7 @@ Together, this approach enables a comprehensive, MRI-only MSK examination in und
     allowfullscreen loading="lazy" title="ISMRM 2025 slides"
     height="850px"></iframe>
   <div class="slides-swipe">
-    <img src="/assets/pdf/slides/rsna2026_education_exhibits_title_slide_V2.png" alt="Slide 1" loading="lazy">
+    <img src="/assets/proj/canon_2_ute/rsna2026_education_exhibits_title_slide_V2.png" alt="Slide 1" loading="lazy">
     <!-- add one <img> per slide -->
   </div>
   <p><a href="/assets/pdf/slides/rsna26_edu_exhibits_mri_artifacts_rev4.0_LONG.pdf">Download PDF</a></p>
