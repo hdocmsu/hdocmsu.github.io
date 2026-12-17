@@ -3,7 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Selected projects. See Publications for the complete list.
-nav: true
+nav: false
 display_categories: [Canon, USC, ICTP, Misc]
 horizontal: true
 substack: true

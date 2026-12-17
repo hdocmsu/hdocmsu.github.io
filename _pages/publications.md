@@ -25,7 +25,7 @@ years_abstracts:
         2007,
     ]
 years_patents: [2016]
-nav: true
+nav: false
 substack: true
 social: true
 importance: 2

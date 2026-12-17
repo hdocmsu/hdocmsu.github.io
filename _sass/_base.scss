@@ -1039,3 +1039,14 @@ h5 {
 .callout-tip > p:last-child {
   margin-bottom: 0.85rem;
 }
+
+.navbar .dropdown-menu .dropdown-item {
+  font-weight: 700; // or 'bold'
+  font-size: 1.0rem; // slightly smaller than default
+  color: var(--global-bold-submenu-text-color) !important;
+
+  &:hover,
+  &:focus {
+    color: var(--global-theme-color) !important;
+  }
+}

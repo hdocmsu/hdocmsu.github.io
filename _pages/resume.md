@@ -3,7 +3,7 @@ layout: resume
 permalink: /resume/
 title: Resume
 description: Senior MRI Physicist
-nav: true
+nav: false
 social: true # includes social icons at the bottom of the page
 importance: 5
 # toc: true
