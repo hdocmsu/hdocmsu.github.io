@@ -2,9 +2,9 @@
 layout: contact
 permalink: /contact/
 title: Contact
-nav: true
+nav: false
 description: 
-importance: 6
+importance: 8
 social: true # includes social icons at the bottom of the page
 substack: false
 ---

@@ -1,6 +1,7 @@
 ---
 layout: about
-title: About
+title: Home
+nav: false
 description: Senior MRI Physicist
 permalink: /
 importance: 1

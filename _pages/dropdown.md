@@ -2,7 +2,7 @@
 layout: page
 title: Credentials
 nav: true
-nav_order: 2
+nav_order: 8
 dropdown: true
 children:
   - title: Publications
@@ -11,7 +11,9 @@ children:
     permalink: /talks/
   - title: Projects
     permalink: /projects/
-  - title: divider
   - title: Resume
     permalink: /resume/
+  - title: divider
+  - title: Contact
+    permalink: /contact/
 ---

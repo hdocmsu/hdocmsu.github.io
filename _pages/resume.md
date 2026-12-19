@@ -5,7 +5,7 @@ title: Resume
 description: Senior MRI Physicist
 nav: false
 social: true # includes social icons at the bottom of the page
-importance: 5
+importance: 8
 # toc: true
 substack: true
 ---

@@ -8,7 +8,7 @@ display_categories: [Canon, USC, ICTP, Misc]
 horizontal: true
 substack: true
 social: true
-importance: 4
+importance: 8
 ---
 
 <div class="projects">
