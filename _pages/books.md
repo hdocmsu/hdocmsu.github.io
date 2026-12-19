@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /books/
 nav: true
 title: Books
 description: A list of book projects that I have been working on.
