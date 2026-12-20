@@ -16,8 +16,4 @@ children:
   - title: divider
   - title: Contact
     permalink: /contact/
-  - title: Subscribe
-    permalink: /subscribe/
-  - title: Custom Request
-    permalink: /request/
 ---
