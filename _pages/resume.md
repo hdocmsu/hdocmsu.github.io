@@ -225,7 +225,7 @@ h6 {text-align: center;}
 
 ## Selected Publications
 
-See [Publications](https://hdocmsu.github.io/publications/) for the complete list.
+See [Publications](/publications/) for the complete list.
 
 #### Selected Peer-reviewed Journal Papers
 
@@ -256,7 +256,7 @@ See [Publications](https://hdocmsu.github.io/publications/) for the complete lis
 
 ## Selected Talks
 
-See [Talks](https://hdocmsu.github.io/talks/) for the complete list.
+See [Talks](/talks/) for the complete list.
 
 <div class="card_for_cv">
 <ul>
