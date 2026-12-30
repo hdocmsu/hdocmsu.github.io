@@ -1,6 +1,6 @@
 ---
 layout: page
-title: ArtStore
+title: MRIStore
 permalink: https://shop.hdomriphysics.com/
 nav: true
 nav_order: 8
