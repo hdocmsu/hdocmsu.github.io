@@ -4,7 +4,8 @@ permalink: /books/
 nav: true
 title: Books
 description: A list of book projects that I have been working on.
-nav_order: 7
+nav_order: 8
+importance: 3
 social: true # includes social icons at the bottom of the page
 substack: true
 ---

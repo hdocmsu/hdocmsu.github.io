@@ -4,7 +4,7 @@ title: Home
 nav: false
 description: Senior MRI Physicist
 permalink: /
-importance: 1
+importance: 8
 profile:
     align: right
     image: HungDO_small.jpg

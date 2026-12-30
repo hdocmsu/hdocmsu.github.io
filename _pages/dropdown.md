@@ -3,6 +3,7 @@ layout: page
 title: Work
 nav: true
 nav_order: 8
+importance: 7
 dropdown: true
 children:
   - title: Publications
