@@ -19,7 +19,7 @@ latest_posts:
   scrollable: false
 ---
 
-I work to translate innovative imaging solutions, including deep learning reconstruction ([DLR](/projects/canon_1_dlr/)), multi-echo ultra-short echo time ([mecho-UTE](/projects/canon_2_ute/)) imaging, compressed sensing ([CS](/projects/canon_3_cs/)), into the clinical practice through hypothesis-driven research, clinical validations, and support for the FDA 510(k) submissions. I have a proven record of leading and contributing to interdisciplinary collaborations across clinical, technical, commercial, and regulatory teams. For detailed information about my experience, please see the [Publications](/publications/), [Talks](/talks/), [Projects](/projects/), and [Resume](/resume/) pages. For inquiries, feel free to <a href="mailto:{{ site.email }}" style="color: var(--global-theme-color);">email me</a>. 
+I work to translate innovative imaging solutions, including deep learning reconstruction ([DLR](/projects/canon_1_dlr/)), multi-echo ultra-short echo time ([mecho-UTE](/projects/canon_2_ute/)) imaging, compressed sensing ([CS](/projects/canon_3_cs/)), into the clinical practice through hypothesis-driven research, clinical validations, and support for the FDA 510(k) submissions. I have a proven record of leading and contributing to interdisciplinary collaborations across clinical, technical, commercial, and regulatory teams. For detailed information about my experience, please see the [Publications](/publications/), [Talks](/talks/), [Projects](/projects/), and [Resume](/resume/) pages. For inquiries, feel free to [contact me](/contact/).
 
 In my free time, I enjoy walking in nature, learning new knowledge in principled ways, and experimenting with new ideas.
 
